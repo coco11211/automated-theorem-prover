@@ -1,0 +1,8 @@
+{
+  "premises": [
+    "A => B",
+    "B => C"
+  ],
+  "conclusion": "A => C",
+  "mode": "prove"
+}

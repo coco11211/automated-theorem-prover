@@ -1,0 +1,5 @@
+{
+  "premises": [],
+  "conclusion": "!(A & B) <=> (!A | !B)",
+  "mode": "tautology"
+}
